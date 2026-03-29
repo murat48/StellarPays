@@ -1,0 +1,1 @@
+/home/muratkeskin/stellarbeltprogression/StellarPay/target/wasm32-unknown-unknown/release/stellar_payment_contract.wasm: /home/muratkeskin/stellarbeltprogression/StellarPay/contracts/payment/src/lib.rs
